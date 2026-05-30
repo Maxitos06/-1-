@@ -1,0 +1,171 @@
+body {
+    font-family: 'Comic Neue', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #1e241f; 
+    color: #f0f3f1;
+}
+
+header {
+    background-color: #2d3a30; 
+    border-bottom: 3px solid #8ba870; 
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: #a3c985;
+    font-size: 2.5em;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px; 
+}
+
+
+.site-logo {
+    width: 50px;       
+    height: 50px;      
+    object-fit: contain;
+}
+
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: #e2ebd9;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #a3c985;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #273029;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+}
+
+h2 {
+    color: #bbf28c;
+    border-bottom: 1px solid #445447;
+    padding-bottom: 10px;
+}
+
+.dino-card {
+    background: #313d34;
+    padding: 15px;
+    margin: 20px 0;
+    border-left: 5px solid #8ba870;
+    border-radius: 4px;
+}
+
+
+.dino-img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-top: 12px;
+    border: 1px solid #445447;
+}
+
+/* Стили для всплывающего окна (Модального) */
+.modal {
+    display: none; /* По умолчанию скрыто */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8); /* Затемнение фона */
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #273029;
+    border: 2px solid #8ba870;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.7);
+    text-align: center;
+}
+
+/* Кнопка закрытия (крестик) */
+.close-btn {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    color: #a3c985;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close-btn:hover {
+    color: #ff6b6b;
+}
+
+/* Изменяем курсор для карточек, чтобы было понятно, что на них можно кликнуть */
+.dino-card {
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.dino-card:hover {
+    transform: scale(1.02);
+    background-color: #3a473d;
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #3a473d;
+    border: 1px solid #556b5a;
+    color: #fff;
+    border-radius: 4px;
+}
+
+button {
+    background: #739657;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+}
+
+button:hover {
+    background: #8ba870;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: #141815;
+    font-size: 0.9em;
+    color: #617365;
+}
